@@ -6,6 +6,50 @@
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
       "from": 57,
       "to": 57,
+      "fromQty": 249,
+      "toQty": 250,
+      "date": "2026-12-01T16:59:13.869Z"
+    },
+    {
+      "type": "online_changed",
+      "goodsNo": "A000000207822",
+      "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
+      "from": 652,
+      "to": 533,
+      "date": "2026-12-01T16:59:13.869Z"
+    },
+    {
+      "type": "stock_changed",
+      "goodsNo": "A000000154189",
+      "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
+      "from": 45,
+      "to": 47,
+      "fromQty": 192,
+      "toQty": 189,
+      "date": "2026-12-01T16:59:13.869Z"
+    },
+    {
+      "type": "online_changed",
+      "goodsNo": "A000000154189",
+      "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
+      "from": 933,
+      "to": 742,
+      "date": "2026-12-01T16:59:13.869Z"
+    },
+    {
+      "type": "online_changed",
+      "goodsNo": "A000000239102",
+      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
+      "from": 6016,
+      "to": 5241,
+      "date": "2026-12-01T16:59:13.869Z"
+    },
+    {
+      "type": "stock_changed",
+      "goodsNo": "A000000207822",
+      "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
+      "from": 57,
+      "to": 57,
       "fromQty": 215,
       "toQty": 249,
       "date": "2026-11-30T09:25:33.768Z"
@@ -4345,50 +4389,6 @@
       "from": 408,
       "to": 695,
       "date": "2026-09-02T05:39:51.560Z"
-    },
-    {
-      "type": "online_changed",
-      "goodsNo": "A000000239102",
-      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 6835,
-      "to": 6029,
-      "date": "2026-09-02T05:39:51.560Z"
-    },
-    {
-      "type": "stock_changed",
-      "goodsNo": "A000000207822",
-      "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 68,
-      "to": 69,
-      "fromQty": 305,
-      "toQty": 299,
-      "date": "2026-09-01T06:11:56.736Z"
-    },
-    {
-      "type": "online_changed",
-      "goodsNo": "A000000207822",
-      "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 1264,
-      "to": 1164,
-      "date": "2026-09-01T06:11:56.736Z"
-    },
-    {
-      "type": "stock_changed",
-      "goodsNo": "A000000154189",
-      "goodsName": "어노브 볼륨 업 컬링 에센스 147ml  (수분 컬크림)",
-      "from": 46,
-      "to": 46,
-      "fromQty": 203,
-      "toQty": 202,
-      "date": "2026-09-01T06:11:56.736Z"
-    },
-    {
-      "type": "online_changed",
-      "goodsNo": "A000000154189",
-      "goodsName": "어노브 볼륨 업 컬링 에센스 147ml  (수분 컬크림)",
-      "from": 493,
-      "to": 408,
-      "date": "2026-09-01T06:11:56.736Z"
     }
   ]
 }
