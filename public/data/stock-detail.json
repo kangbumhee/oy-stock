@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:21:56.203Z",
+  "updatedAt": "2026-12-04T01:42:39.554Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -19,53 +19,43 @@
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
       "from": 57,
       "to": 57,
-      "fromQty": 250,
-      "toQty": 262,
-      "date": "2026-12-02T22:21:56.203Z"
+      "fromQty": 262,
+      "toQty": 261,
+      "date": "2026-12-04T01:42:39.554Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 533,
-      "to": 415,
-      "date": "2026-12-02T22:21:56.203Z"
+      "from": 415,
+      "to": 371,
+      "date": "2026-12-04T01:42:39.554Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 47,
-      "to": 48,
-      "fromQty": 189,
-      "toQty": 195,
-      "date": "2026-12-02T22:21:56.203Z"
+      "from": 48,
+      "to": 49,
+      "fromQty": 195,
+      "toQty": 196,
+      "date": "2026-12-04T01:42:39.554Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 742,
-      "to": 678,
-      "date": "2026-12-02T22:21:56.203Z"
-    },
-    {
-      "type": "stock_changed",
-      "goodsNo": "A000000239102",
-      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 1,
-      "to": 1,
-      "fromQty": 10,
-      "toQty": 19,
-      "date": "2026-12-02T22:21:56.203Z"
+      "from": 678,
+      "to": 667,
+      "date": "2026-12-04T01:42:39.554Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 5241,
-      "to": 5561,
-      "date": "2026-12-02T22:21:56.203Z"
+      "from": 5561,
+      "to": 5272,
+      "date": "2026-12-04T01:42:39.554Z"
     }
   ],
   "products": {
@@ -85,9 +75,9 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 47,
-          "totalQty": 191,
-          "onlineQty": 678,
+          "inStock": 48,
+          "totalQty": 192,
+          "onlineQty": 667,
           "maxOrderQty": 6,
           "deliveredToday": true,
           "presentable": false,
@@ -99,17 +89,17 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
               "name": "김포한강로점",
               "code": "DEC6",
               "dist": 1.23,
-              "qty": 9,
-              "o2o": 7,
+              "qty": 8,
+              "o2o": 6,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -119,7 +109,7 @@
               "qty": 14,
               "o2o": 11,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -129,7 +119,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -139,17 +129,17 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
               "name": "김포사우점",
               "code": "DF3E",
               "dist": 3.97,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 6,
+              "o2o": 4,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -159,17 +149,17 @@
               "qty": 5,
               "o2o": 4,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
               "name": "김포구래점",
               "code": "D511",
               "dist": 4.94,
-              "qty": 5,
-              "o2o": 4,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -179,27 +169,27 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
               "name": "검단신도시점",
               "code": "D399",
               "dist": 5.11,
-              "qty": 0,
+              "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
               "name": "김포풍무점",
               "code": "DB7C",
               "dist": 5.2,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -209,7 +199,7 @@
               "qty": 7,
               "o2o": 5,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -219,7 +209,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -229,7 +219,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -239,7 +229,7 @@
               "qty": 8,
               "o2o": 6,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -249,7 +239,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -259,27 +249,27 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
               "name": "일산주엽점",
               "code": "DE0D",
               "dist": 7.66,
-              "qty": 5,
-              "o2o": 4,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
               "name": "주엽역점",
               "code": "DB17",
               "dist": 7.81,
-              "qty": 5,
-              "o2o": 4,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -289,7 +279,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -299,27 +289,27 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
               "name": "정발산로점",
               "code": "D178",
               "dist": 8.03,
-              "qty": 1,
-              "o2o": 0,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
               "name": "인천검암점",
               "code": "D375",
               "dist": 8.33,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -329,17 +319,17 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
               "name": "일산후곡점",
               "code": "D381",
               "dist": 8.57,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -349,7 +339,7 @@
               "qty": 6,
               "o2o": 4,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -359,7 +349,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -369,27 +359,27 @@
               "qty": 4,
               "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
               "name": "김포통진점",
               "code": "BA49",
               "dist": 9.12,
-              "qty": 0,
-              "o2o": 0,
+              "qty": 3,
+              "o2o": 2,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
               "name": "백석역점",
               "code": "D527",
               "dist": 9.15,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
@@ -413,7 +403,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -423,7 +413,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -433,7 +423,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -443,7 +433,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -453,7 +443,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -463,7 +453,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -473,7 +463,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -483,7 +473,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -493,7 +483,7 @@
               "qty": 4,
               "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -503,7 +493,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -513,7 +503,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -523,7 +513,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -533,7 +523,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -543,7 +533,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -553,7 +543,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -563,7 +553,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -573,7 +563,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -583,7 +573,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -593,7 +583,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -603,7 +593,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -613,7 +603,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -623,7 +613,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -633,7 +623,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -643,7 +633,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -653,7 +643,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -663,7 +653,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -673,7 +663,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -683,7 +673,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -693,7 +683,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -703,13 +693,13 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
         }
       ],
-      "updatedAt": "2026-12-02T22:21:56.203Z"
+      "updatedAt": "2026-12-04T01:42:39.554Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -729,7 +719,7 @@
           "totalStores": 50,
           "inStock": 45,
           "totalQty": 216,
-          "onlineQty": 415,
+          "onlineQty": 371,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -741,7 +731,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -751,17 +741,17 @@
               "qty": 6,
               "o2o": 4,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
               "name": "김포장기점",
               "code": "D300",
               "dist": 1.4,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -771,7 +761,7 @@
               "qty": 4,
               "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -781,7 +771,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -791,17 +781,17 @@
               "qty": 7,
               "o2o": 5,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
               "name": "검단사거리점",
               "code": "D402",
               "dist": 4.81,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -811,7 +801,7 @@
               "qty": 30,
               "o2o": 24,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -821,17 +811,17 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
               "name": "검단신도시점",
               "code": "D399",
               "dist": 5.11,
-              "qty": 2,
+              "qty": 3,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -841,7 +831,7 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -851,7 +841,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -861,7 +851,7 @@
               "qty": 9,
               "o2o": 7,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -871,7 +861,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -881,7 +871,7 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -891,7 +881,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -901,7 +891,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -911,7 +901,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -921,7 +911,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -931,7 +921,7 @@
               "qty": 5,
               "o2o": 4,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -941,17 +931,17 @@
               "qty": 8,
               "o2o": 6,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
               "name": "정발산로점",
               "code": "D178",
               "dist": 8.03,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -961,7 +951,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -971,17 +961,17 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
               "name": "일산후곡점",
               "code": "D381",
               "dist": 8.57,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -991,7 +981,7 @@
               "qty": 7,
               "o2o": 5,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -1001,7 +991,7 @@
               "qty": 9,
               "o2o": 7,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -1011,7 +1001,7 @@
               "qty": 7,
               "o2o": 5,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -1021,7 +1011,7 @@
               "qty": 5,
               "o2o": 4,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -1031,7 +1021,7 @@
               "qty": 5,
               "o2o": 4,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
@@ -1042,7 +1032,7 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822110ko.jpg?l=ko",
           "totalStores": 50,
           "inStock": 12,
-          "totalQty": 46,
+          "totalQty": 45,
           "onlineQty": 0,
           "maxOrderQty": 10,
           "deliveredToday": true,
@@ -1055,7 +1045,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -1065,7 +1055,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -1075,7 +1065,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -1085,7 +1075,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -1095,7 +1085,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -1105,7 +1095,7 @@
               "qty": 4,
               "o2o": 3,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -1115,7 +1105,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -1125,7 +1115,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -1135,7 +1125,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -1145,7 +1135,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -1155,7 +1145,7 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -1165,7 +1155,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -1175,7 +1165,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -1185,7 +1175,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -1195,7 +1185,7 @@
               "qty": 1,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -1205,7 +1195,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -1215,7 +1205,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -1225,7 +1215,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -1235,7 +1225,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -1245,7 +1235,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -1255,7 +1245,7 @@
               "qty": 3,
               "o2o": 2,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -1265,7 +1255,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -1275,7 +1265,7 @@
               "qty": 2,
               "o2o": 1,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -1285,7 +1275,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -1295,7 +1285,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -1305,7 +1295,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -1315,7 +1305,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -1325,7 +1315,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -1335,7 +1325,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -1345,13 +1335,13 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
         }
       ],
-      "updatedAt": "2026-12-02T22:21:56.203Z"
+      "updatedAt": "2026-12-04T01:42:39.554Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1383,7 +1373,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -1393,7 +1383,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -1403,7 +1393,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -1413,7 +1403,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -1423,7 +1413,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -1433,7 +1423,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -1443,7 +1433,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -1453,7 +1443,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -1463,7 +1453,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -1473,7 +1463,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -1483,7 +1473,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -1493,7 +1483,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -1503,7 +1493,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -1513,7 +1503,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -1523,7 +1513,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -1533,7 +1523,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -1543,7 +1533,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -1553,7 +1543,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -1563,7 +1553,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -1573,7 +1563,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -1583,7 +1573,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -1593,7 +1583,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -1603,7 +1593,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -1613,7 +1603,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -1623,7 +1613,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -1633,7 +1623,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -1643,7 +1633,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -1653,7 +1643,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -1663,7 +1653,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -1673,13 +1663,13 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
         }
       ],
-      "updatedAt": "2026-12-02T22:21:56.203Z"
+      "updatedAt": "2026-12-04T01:42:39.554Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1691,7 +1681,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-02T22:21:56.203Z"
+      "updatedAt": "2026-12-04T01:42:39.554Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1703,7 +1693,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-02T22:21:56.203Z"
+      "updatedAt": "2026-12-04T01:42:39.554Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1723,7 +1713,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 19,
-          "onlineQty": 2707,
+          "onlineQty": 2534,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -1735,7 +1725,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -1745,7 +1735,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -1755,7 +1745,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -1765,7 +1755,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -1775,7 +1765,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -1785,7 +1775,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -1795,7 +1785,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -1805,7 +1795,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -1815,7 +1805,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -1825,7 +1815,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -1835,7 +1825,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -1845,7 +1835,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -1855,7 +1845,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -1865,7 +1855,7 @@
               "qty": 19,
               "o2o": 15,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -1875,7 +1865,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -1885,7 +1875,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -1895,7 +1885,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -1905,7 +1895,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -1915,7 +1905,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -1925,7 +1915,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -1935,7 +1925,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -1945,7 +1935,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -1955,7 +1945,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -1965,7 +1955,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -1975,7 +1965,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -1985,7 +1975,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -1995,7 +1985,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -2005,7 +1995,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -2015,7 +2005,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -2025,7 +2015,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
@@ -2037,7 +2027,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 482,
+          "onlineQty": 453,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2049,7 +2039,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -2059,7 +2049,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -2069,7 +2059,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -2079,7 +2069,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -2089,7 +2079,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -2099,7 +2089,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -2109,7 +2099,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -2119,7 +2109,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -2129,7 +2119,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -2139,7 +2129,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -2149,7 +2139,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -2159,7 +2149,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -2169,7 +2159,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -2179,7 +2169,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2189,7 +2179,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -2199,7 +2189,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -2209,7 +2199,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -2219,7 +2209,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -2229,7 +2219,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -2239,7 +2229,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -2249,7 +2239,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -2259,7 +2249,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -2269,7 +2259,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -2279,7 +2269,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -2289,7 +2279,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -2299,7 +2289,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -2309,7 +2299,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -2319,7 +2309,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -2329,7 +2319,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -2339,7 +2329,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
@@ -2351,7 +2341,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 1151,
+          "onlineQty": 1110,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2363,7 +2353,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -2373,7 +2363,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -2383,7 +2373,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -2393,7 +2383,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -2403,7 +2393,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -2413,7 +2403,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -2423,7 +2413,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -2433,7 +2423,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -2443,7 +2433,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -2453,7 +2443,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -2463,7 +2453,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -2473,7 +2463,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -2483,7 +2473,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -2493,7 +2483,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2503,7 +2493,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -2513,7 +2503,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -2523,7 +2513,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -2533,7 +2523,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -2543,7 +2533,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -2553,7 +2543,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -2563,7 +2553,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -2573,7 +2563,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -2583,7 +2573,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -2593,7 +2583,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -2603,7 +2593,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -2613,7 +2603,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -2623,7 +2613,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -2633,7 +2623,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -2643,7 +2633,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -2653,7 +2643,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
@@ -2665,7 +2655,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 1221,
+          "onlineQty": 1175,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2677,7 +2667,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
             },
             {
@@ -2687,7 +2677,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
             },
             {
@@ -2697,7 +2687,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 119 승문프라자 1층"
             },
             {
@@ -2707,7 +2697,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
             },
             {
@@ -2717,7 +2707,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
             },
             {
@@ -2727,7 +2717,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 847"
             },
             {
@@ -2737,7 +2727,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 검단로 480"
             },
             {
@@ -2747,7 +2737,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
             },
             {
@@ -2757,7 +2747,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
             },
             {
@@ -2767,7 +2757,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 완정로 14"
             },
             {
@@ -2777,7 +2767,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 풍무로 107 장호프라자 101호, 104호"
             },
             {
@@ -2787,7 +2777,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
             },
             {
@@ -2797,7 +2787,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
             },
             {
@@ -2807,7 +2797,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2817,7 +2807,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
             },
             {
@@ -2827,7 +2817,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
             },
             {
@@ -2837,7 +2827,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
             },
             {
@@ -2847,7 +2837,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
             },
             {
@@ -2857,7 +2847,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
             },
             {
@@ -2867,7 +2857,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
             },
             {
@@ -2877,7 +2867,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
             },
             {
@@ -2887,7 +2877,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
             },
             {
@@ -2897,7 +2887,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "인천광역시 서해구 승학로 491"
             },
             {
@@ -2907,7 +2897,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
             },
             {
@@ -2917,7 +2907,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
             },
             {
@@ -2927,7 +2917,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
             },
             {
@@ -2937,7 +2927,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 고촌읍 김포대로 340 101호~103호"
             },
             {
@@ -2947,7 +2937,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
             },
             {
@@ -2957,7 +2947,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 김포시 통진읍 조강로 46-1 1층, B1층"
             },
             {
@@ -2967,13 +2957,13 @@
               "qty": 0,
               "o2o": 0,
               "pickup": true,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1066"
             }
           ]
         }
       ],
-      "updatedAt": "2026-12-02T22:21:56.203Z"
+      "updatedAt": "2026-12-04T01:42:39.554Z"
     }
   }
 }
