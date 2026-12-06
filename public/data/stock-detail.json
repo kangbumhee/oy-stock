@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:45:17.627Z",
+  "updatedAt": "2026-12-06T08:30:46.311Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -17,37 +17,61 @@
       "type": "stock_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 57,
-      "to": 54,
-      "fromQty": 261,
-      "toQty": 250,
-      "date": "2026-12-05T08:45:17.627Z"
+      "from": 54,
+      "to": 52,
+      "fromQty": 250,
+      "toQty": 238,
+      "date": "2026-12-06T08:30:46.311Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 371,
-      "to": 213,
-      "date": "2026-12-05T08:45:17.627Z"
+      "from": 213,
+      "to": 58,
+      "date": "2026-12-06T08:30:46.311Z"
+    },
+    {
+      "type": "price_up",
+      "goodsNo": "A000000207822",
+      "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
+      "from": 7130,
+      "to": 7500,
+      "date": "2026-12-06T08:30:46.311Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 49,
-      "to": 47,
-      "fromQty": 196,
-      "toQty": 175,
-      "date": "2026-12-05T08:45:17.627Z"
+      "from": 47,
+      "to": 46,
+      "fromQty": 175,
+      "toQty": 163,
+      "date": "2026-12-06T08:30:46.311Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 667,
-      "to": 614,
-      "date": "2026-12-05T08:45:17.627Z"
+      "from": 614,
+      "to": 556,
+      "date": "2026-12-06T08:30:46.311Z"
+    },
+    {
+      "type": "price_up",
+      "goodsNo": "A000000154189",
+      "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
+      "from": 14160,
+      "to": 14900,
+      "date": "2026-12-06T08:30:46.311Z"
+    },
+    {
+      "type": "price_up",
+      "goodsNo": "A000000256047",
+      "goodsName": "[NEW] 토리든 다이브인 저분자 히알루론산 세럼 50ml 더블 기획 (밸풀 세럼 20ml+선크림 20ml) ",
+      "from": 27080,
+      "to": 38000,
+      "date": "2026-12-06T08:30:46.311Z"
     },
     {
       "type": "stock_changed",
@@ -55,26 +79,34 @@
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
       "from": 1,
       "to": 1,
-      "fromQty": 19,
-      "toQty": 15,
-      "date": "2026-12-05T08:45:17.627Z"
+      "fromQty": 15,
+      "toQty": 14,
+      "date": "2026-12-06T08:30:46.311Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 5272,
-      "to": 4643,
-      "date": "2026-12-05T08:45:17.627Z"
+      "from": 4643,
+      "to": 3854,
+      "date": "2026-12-06T08:30:46.311Z"
+    },
+    {
+      "type": "price_up",
+      "goodsNo": "A000000239102",
+      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
+      "from": 24200,
+      "to": 25200,
+      "date": "2026-12-06T08:30:46.311Z"
     }
   ],
   "products": {
     "A000000154189": {
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "price": 14160,
+      "price": 14900,
       "originalPrice": 16000,
-      "discountRate": 11,
+      "discountRate": 6,
       "thumbnail": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015418928ko.jpg?l=ko",
       "itemCount": 2,
       "status": "active",
@@ -85,9 +117,9 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 46,
-          "totalQty": 172,
-          "onlineQty": 614,
+          "inStock": 45,
+          "totalQty": 160,
+          "onlineQty": 556,
           "maxOrderQty": 6,
           "deliveredToday": true,
           "presentable": false,
@@ -166,8 +198,8 @@
               "name": "김포구래점",
               "code": "D511",
               "dist": 4.94,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
@@ -226,8 +258,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -286,8 +318,8 @@
               "name": "라페스타사거리점",
               "code": "B126",
               "dist": 7.96,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 0,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
@@ -306,8 +338,8 @@
               "name": "정발산로점",
               "code": "D178",
               "dist": 8.03,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
@@ -709,15 +741,15 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-05T08:45:17.627Z"
+      "updatedAt": "2026-12-06T08:30:46.311Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "price": 7130,
+      "price": 7500,
       "originalPrice": 7900,
-      "discountRate": 9,
-      "thumbnail": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822110ko.jpg?l=ko",
+      "discountRate": 5,
+      "thumbnail": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822102ko.jpg?l=ko",
       "itemCount": 2,
       "status": "active",
       "statusLabel": "✅ 재고있음",
@@ -727,9 +759,9 @@
           "productId": "8809714721858",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
-          "inStock": 43,
-          "totalQty": 208,
-          "onlineQty": 213,
+          "inStock": 42,
+          "totalQty": 199,
+          "onlineQty": 58,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -808,8 +840,8 @@
               "name": "김포구래점",
               "code": "D511",
               "dist": 4.94,
-              "qty": 29,
-              "o2o": 23,
+              "qty": 28,
+              "o2o": 22,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강9로76번길 21"
@@ -818,8 +850,8 @@
               "name": "김포구래로데오점",
               "code": "DE12",
               "dist": 5.08,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
@@ -848,7 +880,7 @@
               "name": "김포풍무역점",
               "code": "DD02",
               "dist": 5.33,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": true,
               "open": true,
@@ -1039,10 +1071,10 @@
         {
           "name": "[짱구기획] 딥클린마스터(+스티커+면봉)",
           "productId": "8809635333864",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822110ko.jpg?l=ko",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822102ko.jpg?l=ko",
           "totalStores": 50,
-          "inStock": 11,
-          "totalQty": 42,
+          "inStock": 10,
+          "totalQty": 39,
           "onlineQty": 0,
           "maxOrderQty": 10,
           "deliveredToday": true,
@@ -1351,14 +1383,14 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-05T08:45:17.627Z"
+      "updatedAt": "2026-12-06T08:30:46.311Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
       "goodsName": "[NEW] 토리든 다이브인 저분자 히알루론산 세럼 50ml 더블 기획 (밸풀 세럼 20ml+선크림 20ml) ",
-      "price": 27080,
+      "price": 38000,
       "originalPrice": 38000,
-      "discountRate": 28,
+      "discountRate": 0,
       "thumbnail": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0025/A00000025604711ko.jpg?l=ko",
       "itemCount": 1,
       "status": "soldout",
@@ -1679,7 +1711,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-05T08:45:17.627Z"
+      "updatedAt": "2026-12-06T08:30:46.311Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1691,7 +1723,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-05T08:45:17.627Z"
+      "updatedAt": "2026-12-06T08:30:46.311Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1703,14 +1735,14 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-05T08:45:17.627Z"
+      "updatedAt": "2026-12-06T08:30:46.311Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "price": 24200,
+      "price": 25200,
       "originalPrice": 36000,
-      "discountRate": 32,
+      "discountRate": 30,
       "thumbnail": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0023/A00000023910268ko.png?l=ko",
       "itemCount": 4,
       "status": "active",
@@ -1722,8 +1754,8 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/6059018786363119327.jpg",
           "totalStores": 50,
           "inStock": 1,
-          "totalQty": 15,
-          "onlineQty": 2053,
+          "totalQty": 14,
+          "onlineQty": 1593,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -1862,8 +1894,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 15,
-              "o2o": 12,
+              "qty": 14,
+              "o2o": 11,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -2037,7 +2069,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 597,
+          "onlineQty": 504,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2351,7 +2383,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 975,
+          "onlineQty": 859,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2665,7 +2697,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 1018,
+          "onlineQty": 898,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2973,7 +3005,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-05T08:45:17.627Z"
+      "updatedAt": "2026-12-06T08:30:46.311Z"
     }
   }
 }
