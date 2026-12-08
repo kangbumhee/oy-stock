@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:24:49.476Z",
+  "updatedAt": "2026-12-08T11:36:32.055Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -18,52 +18,46 @@
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
       "from": 52,
-      "to": 52,
-      "fromQty": 238,
+      "to": 53,
+      "fromQty": 236,
       "toQty": 236,
-      "date": "2026-12-07T09:24:49.476Z"
+      "date": "2026-12-08T11:36:32.055Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 58,
-      "to": 59,
-      "date": "2026-12-07T09:24:49.476Z"
+      "from": 59,
+      "to": 355,
+      "date": "2026-12-08T11:36:32.055Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 46,
-      "to": 48,
-      "fromQty": 163,
-      "toQty": 167,
-      "date": "2026-12-07T09:24:49.476Z"
+      "from": 48,
+      "to": 47,
+      "fromQty": 167,
+      "toQty": 163,
+      "date": "2026-12-08T11:36:32.055Z"
     },
     {
-      "type": "online_changed",
-      "goodsNo": "A000000154189",
-      "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 556,
-      "to": 562,
-      "date": "2026-12-07T09:24:49.476Z"
-    },
-    {
-      "type": "price_down",
-      "goodsNo": "A000000256047",
-      "goodsName": "[NEW] 토리든 다이브인 저분자 히알루론산 세럼 50ml 더블 기획 (밸풀 세럼 20ml+선크림 20ml) ",
-      "from": 38000,
-      "to": 28500,
-      "date": "2026-12-07T09:24:49.476Z"
+      "type": "stock_changed",
+      "goodsNo": "A000000239102",
+      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
+      "from": 1,
+      "to": 1,
+      "fromQty": 14,
+      "toQty": 13,
+      "date": "2026-12-08T11:36:32.055Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 3854,
-      "to": 3888,
-      "date": "2026-12-07T09:24:49.476Z"
+      "from": 3888,
+      "to": 3860,
+      "date": "2026-12-08T11:36:32.055Z"
     }
   ],
   "products": {
@@ -83,8 +77,8 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 47,
-          "totalQty": 164,
+          "inStock": 46,
+          "totalQty": 161,
           "onlineQty": 562,
           "maxOrderQty": 6,
           "deliveredToday": true,
@@ -224,8 +218,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 0,
+              "o2o": 0,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -344,8 +338,8 @@
               "name": "파주초롱꽃마을점",
               "code": "DEA6",
               "dist": 8.73,
-              "qty": 8,
-              "o2o": 6,
+              "qty": 7,
+              "o2o": 5,
               "pickup": true,
               "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
@@ -398,7 +392,7 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/5527419672874344827.png",
           "totalStores": 50,
           "inStock": 1,
-          "totalQty": 3,
+          "totalQty": 2,
           "onlineQty": 0,
           "maxOrderQty": 6,
           "deliveredToday": true,
@@ -488,8 +482,8 @@
               "name": "김포구래로데오점",
               "code": "DE12",
               "dist": 5.08,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강4로 525"
@@ -707,7 +701,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-07T09:24:49.476Z"
+      "updatedAt": "2026-12-08T11:36:32.055Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -725,9 +719,9 @@
           "productId": "8809714721858",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
-          "inStock": 42,
+          "inStock": 43,
           "totalQty": 197,
-          "onlineQty": 59,
+          "onlineQty": 355,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -736,8 +730,8 @@
               "name": "김포라베니체점",
               "code": "DB6E",
               "dist": 0.36,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강4로 8 라베니체 마치에비뉴4차 212~214호"
@@ -746,8 +740,8 @@
               "name": "김포한강로점",
               "code": "DEC6",
               "dist": 1.23,
-              "qty": 5,
-              "o2o": 4,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강1로78번길 6-2"
@@ -846,8 +840,8 @@
               "name": "김포풍무역점",
               "code": "DD02",
               "dist": 5.33,
-              "qty": 0,
-              "o2o": 0,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
@@ -1349,7 +1343,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-07T09:24:49.476Z"
+      "updatedAt": "2026-12-08T11:36:32.055Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1677,7 +1671,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-07T09:24:49.476Z"
+      "updatedAt": "2026-12-08T11:36:32.055Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1689,7 +1683,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-07T09:24:49.476Z"
+      "updatedAt": "2026-12-08T11:36:32.055Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1701,7 +1695,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-07T09:24:49.476Z"
+      "updatedAt": "2026-12-08T11:36:32.055Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1720,8 +1714,8 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/6059018786363119327.jpg",
           "totalStores": 50,
           "inStock": 1,
-          "totalQty": 14,
-          "onlineQty": 1626,
+          "totalQty": 13,
+          "onlineQty": 1608,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -1860,8 +1854,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 14,
-              "o2o": 11,
+              "qty": 13,
+              "o2o": 10,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -2035,7 +2029,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 506,
+          "onlineQty": 504,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2349,7 +2343,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 860,
+          "onlineQty": 854,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2663,7 +2657,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 896,
+          "onlineQty": 894,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2971,7 +2965,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-07T09:24:49.476Z"
+      "updatedAt": "2026-12-08T11:36:32.055Z"
     }
   }
 }
