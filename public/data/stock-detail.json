@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:01:47.241Z",
+  "updatedAt": "2026-12-12T15:19:16.060Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -18,44 +18,44 @@
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
       "from": 54,
-      "to": 54,
-      "fromQty": 234,
-      "toQty": 231,
-      "date": "2026-12-11T16:01:47.241Z"
+      "to": 53,
+      "fromQty": 231,
+      "toQty": 226,
+      "date": "2026-12-12T15:19:16.060Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 332,
-      "to": 919,
-      "date": "2026-12-11T16:01:47.241Z"
+      "from": 919,
+      "to": 908,
+      "date": "2026-12-12T15:19:16.060Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 47,
-      "to": 46,
-      "fromQty": 167,
-      "toQty": 168,
-      "date": "2026-12-11T16:01:47.241Z"
+      "from": 46,
+      "to": 48,
+      "fromQty": 168,
+      "toQty": 180,
+      "date": "2026-12-12T15:19:16.060Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 547,
-      "to": 1502,
-      "date": "2026-12-11T16:01:47.241Z"
+      "from": 1502,
+      "to": 1488,
+      "date": "2026-12-12T15:19:16.060Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 3692,
-      "to": 5193,
-      "date": "2026-12-11T16:01:47.241Z"
+      "from": 5193,
+      "to": 5142,
+      "date": "2026-12-12T15:19:16.060Z"
     }
   ],
   "products": {
@@ -75,9 +75,9 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 45,
-          "totalQty": 166,
-          "onlineQty": 1502,
+          "inStock": 47,
+          "totalQty": 178,
+          "onlineQty": 1488,
           "maxOrderQty": 6,
           "deliveredToday": true,
           "presentable": false,
@@ -156,7 +156,7 @@
               "name": "김포구래점",
               "code": "D511",
               "dist": 4.94,
-              "qty": 6,
+              "qty": 5,
               "o2o": 4,
               "pickup": true,
               "open": false,
@@ -216,8 +216,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 0,
-              "o2o": 0,
+              "qty": 6,
+              "o2o": 4,
               "pickup": false,
               "open": false,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -236,8 +236,8 @@
               "name": "고양원마운트점",
               "code": "BAC0",
               "dist": 6.89,
-              "qty": 0,
-              "o2o": 0,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": false,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
@@ -256,8 +256,8 @@
               "name": "일산주엽점",
               "code": "DE0D",
               "dist": 7.66,
-              "qty": 1,
-              "o2o": 0,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
               "open": false,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
@@ -296,8 +296,8 @@
               "name": "정발산로점",
               "code": "D178",
               "dist": 8.03,
-              "qty": 7,
-              "o2o": 5,
+              "qty": 6,
+              "o2o": 4,
               "pickup": true,
               "open": false,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
@@ -356,8 +356,8 @@
               "name": "일산역점",
               "code": "DDE9",
               "dist": 9.07,
-              "qty": 7,
-              "o2o": 5,
+              "qty": 6,
+              "o2o": 4,
               "pickup": true,
               "open": false,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
@@ -699,7 +699,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-11T16:01:47.241Z"
+      "updatedAt": "2026-12-12T15:19:16.060Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -717,9 +717,9 @@
           "productId": "8809714721858",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
-          "inStock": 44,
-          "totalQty": 195,
-          "onlineQty": 919,
+          "inStock": 43,
+          "totalQty": 191,
+          "onlineQty": 908,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -858,7 +858,7 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": false,
               "open": false,
@@ -968,8 +968,8 @@
               "name": "일산후곡점",
               "code": "D381",
               "dist": 8.57,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": false,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
@@ -1032,7 +1032,7 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822102ko.jpg?l=ko",
           "totalStores": 50,
           "inStock": 10,
-          "totalQty": 36,
+          "totalQty": 35,
           "onlineQty": 0,
           "maxOrderQty": 10,
           "deliveredToday": true,
@@ -1242,8 +1242,8 @@
               "name": "라페스타점",
               "code": "D057",
               "dist": 7.98,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": false,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
@@ -1341,7 +1341,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-11T16:01:47.241Z"
+      "updatedAt": "2026-12-12T15:19:16.060Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1669,7 +1669,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-11T16:01:47.241Z"
+      "updatedAt": "2026-12-12T15:19:16.060Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1681,7 +1681,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-11T16:01:47.241Z"
+      "updatedAt": "2026-12-12T15:19:16.060Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1693,7 +1693,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-11T16:01:47.241Z"
+      "updatedAt": "2026-12-12T15:19:16.060Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1713,7 +1713,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 13,
-          "onlineQty": 2620,
+          "onlineQty": 2588,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2027,7 +2027,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 597,
+          "onlineQty": 591,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2341,7 +2341,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 1110,
+          "onlineQty": 1105,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2655,7 +2655,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 866,
+          "onlineQty": 858,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2963,7 +2963,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-11T16:01:47.241Z"
+      "updatedAt": "2026-12-12T15:19:16.060Z"
     }
   }
 }
