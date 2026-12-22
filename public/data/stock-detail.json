@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:48:52.717Z",
+  "updatedAt": "2026-12-22T07:16:42.125Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -18,71 +18,61 @@
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
       "from": 53,
-      "to": 53,
-      "fromQty": 224,
-      "toQty": 223,
-      "date": "2026-12-21T06:48:52.717Z"
+      "to": 52,
+      "fromQty": 223,
+      "toQty": 221,
+      "date": "2026-12-22T07:16:42.125Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 200,
-      "to": 165,
-      "date": "2026-12-21T06:48:52.717Z"
+      "from": 165,
+      "to": 151,
+      "date": "2026-12-22T07:16:42.125Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 49,
-      "to": 48,
-      "fromQty": 183,
-      "toQty": 176,
-      "date": "2026-12-21T06:48:52.717Z"
+      "from": 48,
+      "to": 49,
+      "fromQty": 176,
+      "toQty": 175,
+      "date": "2026-12-22T07:16:42.125Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 389,
-      "to": 342,
-      "date": "2026-12-21T06:48:52.717Z"
+      "from": 342,
+      "to": 296,
+      "date": "2026-12-22T07:16:42.125Z"
     },
     {
-      "type": "stock_changed",
-      "goodsNo": "A000000239102",
-      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 1,
-      "to": 2,
-      "fromQty": 12,
-      "toQty": 13,
-      "date": "2026-12-21T06:48:52.717Z"
+      "type": "price_up",
+      "goodsNo": "A000000154189",
+      "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
+      "from": 13900,
+      "to": 14900,
+      "date": "2026-12-22T07:16:42.125Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 2954,
-      "to": 2709,
-      "date": "2026-12-21T06:48:52.717Z"
-    },
-    {
-      "type": "price_down",
-      "goodsNo": "A000000239102",
-      "goodsName": "[8+1매 단독기획] 메디힐 하이퍼 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)",
-      "from": 25200,
-      "to": 24900,
-      "date": "2026-12-21T06:48:52.717Z"
+      "from": 2709,
+      "to": 2550,
+      "date": "2026-12-22T07:16:42.125Z"
     }
   ],
   "products": {
     "A000000154189": {
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "price": 13900,
+      "price": 14900,
       "originalPrice": 16000,
-      "discountRate": 13,
+      "discountRate": 6,
       "thumbnail": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0015/A00000015418928ko.jpg?l=ko",
       "itemCount": 2,
       "status": "active",
@@ -93,12 +83,12 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 47,
-          "totalQty": 175,
-          "onlineQty": 342,
+          "inStock": 48,
+          "totalQty": 174,
+          "onlineQty": 296,
           "maxOrderQty": 6,
           "deliveredToday": true,
-          "presentable": true,
+          "presentable": false,
           "stores": [
             {
               "name": "김포라베니체점",
@@ -224,8 +214,8 @@
               "name": "인천검단센트럴점",
               "code": "DD4B",
               "dist": 5.86,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
@@ -412,7 +402,7 @@
           "onlineQty": 0,
           "maxOrderQty": 6,
           "deliveredToday": true,
-          "presentable": true,
+          "presentable": false,
           "stores": [
             {
               "name": "김포라베니체점",
@@ -717,7 +707,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-21T06:48:52.717Z"
+      "updatedAt": "2026-12-22T07:16:42.125Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -735,9 +725,9 @@
           "productId": "8809714721858",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
-          "inStock": 45,
-          "totalQty": 192,
-          "onlineQty": 165,
+          "inStock": 44,
+          "totalQty": 191,
+          "onlineQty": 151,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -746,7 +736,7 @@
               "name": "김포라베니체점",
               "code": "DB6E",
               "dist": 0.36,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": true,
               "open": true,
@@ -936,8 +926,8 @@
               "name": "라페스타사거리점",
               "code": "B126",
               "dist": 7.96,
-              "qty": 5,
-              "o2o": 4,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
@@ -1016,8 +1006,8 @@
               "name": "일산역점",
               "code": "DDE9",
               "dist": 9.07,
-              "qty": 7,
-              "o2o": 5,
+              "qty": 6,
+              "o2o": 4,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 고양대로 666 어반스카이 D-2동"
@@ -1050,7 +1040,7 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A000000207822102ko.jpg?l=ko",
           "totalStores": 50,
           "inStock": 8,
-          "totalQty": 31,
+          "totalQty": 30,
           "onlineQty": 0,
           "maxOrderQty": 10,
           "deliveredToday": true,
@@ -1359,7 +1349,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-21T06:48:52.717Z"
+      "updatedAt": "2026-12-22T07:16:42.125Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1687,7 +1677,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-21T06:48:52.717Z"
+      "updatedAt": "2026-12-22T07:16:42.125Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1699,7 +1689,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-21T06:48:52.717Z"
+      "updatedAt": "2026-12-22T07:16:42.125Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1711,7 +1701,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-21T06:48:52.717Z"
+      "updatedAt": "2026-12-22T07:16:42.125Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1731,7 +1721,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 12,
-          "onlineQty": 825,
+          "onlineQty": 734,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2045,7 +2035,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 313,
+          "onlineQty": 295,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2359,7 +2349,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 861,
+          "onlineQty": 829,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2673,7 +2663,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 1,
-          "onlineQty": 710,
+          "onlineQty": 692,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2981,7 +2971,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-21T06:48:52.717Z"
+      "updatedAt": "2026-12-22T07:16:42.125Z"
     }
   }
 }
