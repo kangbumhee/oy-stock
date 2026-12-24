@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:01:38.171Z",
+  "updatedAt": "2026-12-24T07:00:56.901Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -17,37 +17,45 @@
       "type": "stock_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 52,
+      "from": 53,
       "to": 53,
-      "fromQty": 221,
-      "toQty": 218,
-      "date": "2026-12-23T07:01:38.171Z"
+      "fromQty": 218,
+      "toQty": 215,
+      "date": "2026-12-24T07:00:56.901Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 151,
-      "to": 139,
-      "date": "2026-12-23T07:01:38.171Z"
+      "from": 139,
+      "to": 320,
+      "date": "2026-12-24T07:00:56.901Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
       "from": 49,
-      "to": 49,
-      "fromQty": 175,
-      "toQty": 180,
-      "date": "2026-12-23T07:01:38.171Z"
+      "to": 48,
+      "fromQty": 180,
+      "toQty": 171,
+      "date": "2026-12-24T07:00:56.901Z"
+    },
+    {
+      "type": "online_changed",
+      "goodsNo": "A000000154189",
+      "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
+      "from": 296,
+      "to": 286,
+      "date": "2026-12-24T07:00:56.901Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[해리포터 에디션/8+1매 단독] 메디힐 하이퍼 겔마스크 4종 (마데카소사이드/콜라겐/PDRN/히알루론산)",
-      "from": 2550,
-      "to": 2427,
-      "date": "2026-12-23T07:01:38.171Z"
+      "from": 2427,
+      "to": 2350,
+      "date": "2026-12-24T07:00:56.901Z"
     }
   ],
   "products": {
@@ -67,9 +75,9 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 48,
-          "totalQty": 179,
-          "onlineQty": 296,
+          "inStock": 47,
+          "totalQty": 170,
+          "onlineQty": 286,
           "maxOrderQty": 6,
           "deliveredToday": true,
           "presentable": false,
@@ -108,8 +116,8 @@
               "name": "김포운양점",
               "code": "D573",
               "dist": 1.57,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
@@ -118,8 +126,8 @@
               "name": "걸포북변역점",
               "code": "DCA9",
               "dist": 2.14,
-              "qty": 0,
-              "o2o": 0,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 걸포2로 21 (걸포동 200번지) 올리브영"
@@ -198,8 +206,8 @@
               "name": "인천검단센트럴점",
               "code": "DD4B",
               "dist": 5.86,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
@@ -211,7 +219,7 @@
               "qty": 4,
               "o2o": 3,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -228,8 +236,8 @@
               "name": "고양원마운트점",
               "code": "BAC0",
               "dist": 6.89,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
@@ -248,8 +256,8 @@
               "name": "일산주엽점",
               "code": "DE0D",
               "dist": 7.66,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
@@ -268,8 +276,8 @@
               "name": "라페스타사거리점",
               "code": "B126",
               "dist": 7.96,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
@@ -298,8 +306,8 @@
               "name": "인천검암점",
               "code": "D375",
               "dist": 8.33,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 서해구 승학로 491"
@@ -308,7 +316,7 @@
               "name": "마두역점",
               "code": "DB4E",
               "dist": 8.52,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": true,
               "open": true,
@@ -525,7 +533,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -691,7 +699,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-23T07:01:38.171Z"
+      "updatedAt": "2026-12-24T07:00:56.901Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -710,8 +718,8 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
           "inStock": 45,
-          "totalQty": 188,
-          "onlineQty": 139,
+          "totalQty": 185,
+          "onlineQty": 320,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -853,7 +861,7 @@
               "qty": 4,
               "o2o": 3,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -1167,7 +1175,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -1333,7 +1341,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-23T07:01:38.171Z"
+      "updatedAt": "2026-12-24T07:00:56.901Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1495,7 +1503,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -1661,7 +1669,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-23T07:01:38.171Z"
+      "updatedAt": "2026-12-24T07:00:56.901Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1673,7 +1681,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-23T07:01:38.171Z"
+      "updatedAt": "2026-12-24T07:00:56.901Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1685,7 +1693,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-23T07:01:38.171Z"
+      "updatedAt": "2026-12-24T07:00:56.901Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1705,7 +1713,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 12,
-          "onlineQty": 660,
+          "onlineQty": 620,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -1847,7 +1855,7 @@
               "qty": 12,
               "o2o": 9,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2019,7 +2027,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 283,
+          "onlineQty": 270,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2161,7 +2169,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2333,7 +2341,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 808,
+          "onlineQty": 795,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2475,7 +2483,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2647,7 +2655,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 1,
-          "onlineQty": 676,
+          "onlineQty": 665,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2789,7 +2797,7 @@
               "qty": 0,
               "o2o": 0,
               "pickup": false,
-              "open": false,
+              "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
             },
             {
@@ -2955,7 +2963,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-23T07:01:38.171Z"
+      "updatedAt": "2026-12-24T07:00:56.901Z"
     }
   }
 }
