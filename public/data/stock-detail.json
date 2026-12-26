@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:20:49.019Z",
+  "updatedAt": "2026-12-26T06:57:26.713Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -19,43 +19,43 @@
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
       "from": 53,
       "to": 53,
-      "fromQty": 215,
-      "toQty": 214,
-      "date": "2026-12-25T07:20:49.019Z"
+      "fromQty": 214,
+      "toQty": 207,
+      "date": "2026-12-26T06:57:26.713Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 320,
-      "to": 309,
-      "date": "2026-12-25T07:20:49.019Z"
+      "from": 309,
+      "to": 702,
+      "date": "2026-12-26T06:57:26.713Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
       "from": 48,
-      "to": 48,
-      "fromQty": 171,
-      "toQty": 166,
-      "date": "2026-12-25T07:20:49.019Z"
+      "to": 49,
+      "fromQty": 166,
+      "toQty": 163,
+      "date": "2026-12-26T06:57:26.713Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 286,
-      "to": 268,
-      "date": "2026-12-25T07:20:49.019Z"
+      "from": 268,
+      "to": 460,
+      "date": "2026-12-26T06:57:26.713Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[해리포터 에디션/8+1매 단독] 메디힐 하이퍼 겔마스크 4종 (마데카소사이드/콜라겐/PDRN/히알루론산)",
-      "from": 2350,
-      "to": 2294,
-      "date": "2026-12-25T07:20:49.019Z"
+      "from": 2294,
+      "to": 2247,
+      "date": "2026-12-26T06:57:26.713Z"
     }
   ],
   "products": {
@@ -75,9 +75,9 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 47,
-          "totalQty": 165,
-          "onlineQty": 268,
+          "inStock": 48,
+          "totalQty": 162,
+          "onlineQty": 460,
           "maxOrderQty": 6,
           "deliveredToday": true,
           "presentable": false,
@@ -216,8 +216,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 1,
+              "o2o": 0,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -226,7 +226,7 @@
               "name": "검단아라점",
               "code": "DDD8",
               "dist": 6.69,
-              "qty": 6,
+              "qty": 5,
               "o2o": 4,
               "pickup": true,
               "open": true,
@@ -336,7 +336,7 @@
               "name": "파주초롱꽃마을점",
               "code": "DEA6",
               "dist": 8.73,
-              "qty": 6,
+              "qty": 5,
               "o2o": 4,
               "pickup": true,
               "open": true,
@@ -699,7 +699,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-25T07:20:49.019Z"
+      "updatedAt": "2026-12-26T06:57:26.713Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -718,8 +718,8 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
           "inStock": 45,
-          "totalQty": 184,
-          "onlineQty": 309,
+          "totalQty": 177,
+          "onlineQty": 702,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -858,8 +858,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 3,
+              "o2o": 2,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -888,8 +888,8 @@
               "name": "대화역점",
               "code": "D451",
               "dist": 6.89,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1581"
@@ -938,8 +938,8 @@
               "name": "정발산로점",
               "code": "D178",
               "dist": 8.03,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 정발산로 23 호수빌딩 1층"
@@ -958,8 +958,8 @@
               "name": "마두역점",
               "code": "DB4E",
               "dist": 8.52,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 중앙로 1182"
@@ -1341,7 +1341,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-25T07:20:49.019Z"
+      "updatedAt": "2026-12-26T06:57:26.713Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1669,7 +1669,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-25T07:20:49.019Z"
+      "updatedAt": "2026-12-26T06:57:26.713Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1681,7 +1681,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-25T07:20:49.019Z"
+      "updatedAt": "2026-12-26T06:57:26.713Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1693,7 +1693,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2026-12-25T07:20:49.019Z"
+      "updatedAt": "2026-12-26T06:57:26.713Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1713,7 +1713,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 12,
-          "onlineQty": 600,
+          "onlineQty": 572,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2027,7 +2027,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 259,
+          "onlineQty": 270,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2341,7 +2341,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 785,
+          "onlineQty": 776,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2655,7 +2655,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 1,
-          "onlineQty": 650,
+          "onlineQty": 629,
           "maxOrderQty": 999,
           "deliveredToday": true,
           "presentable": false,
@@ -2963,7 +2963,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-25T07:20:49.019Z"
+      "updatedAt": "2026-12-26T06:57:26.713Z"
     }
   }
 }
