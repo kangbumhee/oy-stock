@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:51:26.773Z",
+  "updatedAt": "2027-01-02T07:28:35.968Z",
   "location": {
     "lat": 37.640116093792166,
     "lng": 126.68263040287451,
@@ -17,45 +17,37 @@
       "type": "stock_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 54,
+      "from": 55,
       "to": 55,
-      "fromQty": 214,
-      "toQty": 219,
-      "date": "2027-01-01T07:51:26.773Z"
+      "fromQty": 219,
+      "toQty": 217,
+      "date": "2027-01-02T07:28:35.968Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000207822",
       "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 229,
-      "to": 217,
-      "date": "2027-01-01T07:51:26.773Z"
-    },
-    {
-      "type": "price_down",
-      "goodsNo": "A000000207822",
-      "goodsName": "[피지순삭] 일소 딥 클린 마스터 (블랙헤드 제거기)",
-      "from": 7900,
-      "to": 7500,
-      "date": "2027-01-01T07:51:26.773Z"
+      "from": 217,
+      "to": 304,
+      "date": "2027-01-02T07:28:35.968Z"
     },
     {
       "type": "stock_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 43,
-      "to": 49,
-      "fromQty": 150,
-      "toQty": 164,
-      "date": "2027-01-01T07:51:26.773Z"
+      "from": 49,
+      "to": 46,
+      "fromQty": 164,
+      "toQty": 157,
+      "date": "2027-01-02T07:28:35.968Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000154189",
       "goodsName": "[수분/컬지속력] 어노브 볼륨 업 컬링 에센스 147ml",
-      "from": 183,
-      "to": 165,
-      "date": "2027-01-01T07:51:26.773Z"
+      "from": 165,
+      "to": 2118,
+      "date": "2027-01-02T07:28:35.968Z"
     },
     {
       "type": "stock_changed",
@@ -63,17 +55,17 @@
       "goodsName": "[해리포터 에디션/8+1매 단독] 메디힐 하이퍼 겔마스크 4종 (마데카소사이드/콜라겐/PDRN/히알루론산)",
       "from": 51,
       "to": 51,
-      "fromQty": 809,
-      "toQty": 805,
-      "date": "2027-01-01T07:51:26.773Z"
+      "fromQty": 805,
+      "toQty": 793,
+      "date": "2027-01-02T07:28:35.968Z"
     },
     {
       "type": "online_changed",
       "goodsNo": "A000000239102",
       "goodsName": "[해리포터 에디션/8+1매 단독] 메디힐 하이퍼 겔마스크 4종 (마데카소사이드/콜라겐/PDRN/히알루론산)",
-      "from": 1998,
-      "to": 5097,
-      "date": "2027-01-01T07:51:26.773Z"
+      "from": 5097,
+      "to": 4915,
+      "date": "2027-01-02T07:28:35.968Z"
     }
   ],
   "products": {
@@ -93,9 +85,9 @@
           "productId": "8809485532721",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/5/4388832802031998965.png",
           "totalStores": 50,
-          "inStock": 49,
-          "totalQty": 164,
-          "onlineQty": 165,
+          "inStock": 46,
+          "totalQty": 157,
+          "onlineQty": 2118,
           "maxOrderQty": 6,
           "deliveredToday": true,
           "presentable": false,
@@ -134,8 +126,8 @@
               "name": "김포운양점",
               "code": "D573",
               "dist": 1.57,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포한강11로 288-24 1동 제1층 제101호,102호,103호, 115호"
@@ -164,8 +156,8 @@
               "name": "검단사거리점",
               "code": "D402",
               "dist": 4.81,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 검단구 검단로 480"
@@ -184,7 +176,7 @@
               "name": "김포구래로데오점",
               "code": "DE12",
               "dist": 5.08,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": true,
               "open": true,
@@ -214,8 +206,8 @@
               "name": "김포풍무역점",
               "code": "DD02",
               "dist": 5.33,
-              "qty": 1,
-              "o2o": 0,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
               "open": true,
               "addr": "경기도 김포시 김포대로 709 퍼스트블루 1층 올리브영"
@@ -234,8 +226,8 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 0,
+              "o2o": 0,
               "pickup": false,
               "open": true,
               "addr": "경기도 고양시 일산서구 킨텍스로 171 스타필드마켓일산 1층"
@@ -274,8 +266,8 @@
               "name": "일산주엽점",
               "code": "DE0D",
               "dist": 7.66,
-              "qty": 1,
-              "o2o": 0,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1425 삼부르네상스 올리브영"
@@ -284,8 +276,8 @@
               "name": "주엽역점",
               "code": "DB17",
               "dist": 7.81,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 중앙로 1416 한사랑빌딩 101-1호, 101-2호, 102호"
@@ -294,8 +286,8 @@
               "name": "라페스타사거리점",
               "code": "B126",
               "dist": 7.96,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 무궁화로 34 남정씨티프라자Ⅱ"
@@ -304,7 +296,7 @@
               "name": "라페스타점",
               "code": "D057",
               "dist": 7.98,
-              "qty": 1,
+              "qty": 0,
               "o2o": 0,
               "pickup": true,
               "open": true,
@@ -717,7 +709,7 @@
           ]
         }
       ],
-      "updatedAt": "2027-01-01T07:51:26.773Z"
+      "updatedAt": "2027-01-02T07:28:35.968Z"
     },
     "A000000207822": {
       "goodsNo": "A000000207822",
@@ -736,8 +728,8 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2024/6/7327970223215060786.PNG",
           "totalStores": 50,
           "inStock": 47,
-          "totalQty": 189,
-          "onlineQty": 217,
+          "totalQty": 187,
+          "onlineQty": 304,
           "maxOrderQty": 10,
           "deliveredToday": true,
           "presentable": false,
@@ -986,8 +978,8 @@
               "name": "일산후곡점",
               "code": "D381",
               "dist": 8.57,
-              "qty": 3,
-              "o2o": 2,
+              "qty": 2,
+              "o2o": 1,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 일산로 541 수신빌딩"
@@ -1359,7 +1351,7 @@
           ]
         }
       ],
-      "updatedAt": "2027-01-01T07:51:26.773Z"
+      "updatedAt": "2027-01-02T07:28:35.968Z"
     },
     "A000000256047": {
       "goodsNo": "A000000256047",
@@ -1687,7 +1679,7 @@
           ]
         }
       ],
-      "updatedAt": "2027-01-01T07:51:26.773Z"
+      "updatedAt": "2027-01-02T07:28:35.968Z"
     },
     "A000000255385": {
       "goodsNo": "A000000255385",
@@ -1699,7 +1691,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2027-01-01T07:51:26.773Z"
+      "updatedAt": "2027-01-02T07:28:35.968Z"
     },
     "A000000255391": {
       "goodsNo": "A000000255391",
@@ -1711,7 +1703,7 @@
       "status": "discontinued",
       "statusLabel": "⛔ 단종/삭제",
       "options": [],
-      "updatedAt": "2027-01-01T07:51:26.773Z"
+      "updatedAt": "2027-01-02T07:28:35.968Z"
     },
     "A000000239102": {
       "goodsNo": "A000000239102",
@@ -1730,8 +1722,8 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/item/2026/12/21/88f_21103636.jpg",
           "totalStores": 50,
           "inStock": 50,
-          "totalQty": 794,
-          "onlineQty": 3986,
+          "totalQty": 782,
+          "onlineQty": 3868,
           "maxOrderQty": 5,
           "deliveredToday": true,
           "presentable": false,
@@ -1830,8 +1822,8 @@
               "name": "검단신도시점",
               "code": "D399",
               "dist": 5.11,
-              "qty": 12,
-              "o2o": 9,
+              "qty": 11,
+              "o2o": 8,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 검단구 완정로 14"
@@ -1860,8 +1852,8 @@
               "name": "인천검단센트럴점",
               "code": "DD4B",
               "dist": 5.86,
-              "qty": 4,
-              "o2o": 3,
+              "qty": 3,
+              "o2o": 2,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 검단구 이음대로 388 검단에이비엠타워 101, 102호"
@@ -1870,7 +1862,7 @@
               "name": "스타필드마켓일산점",
               "code": "DF6E",
               "dist": 5.91,
-              "qty": 16,
+              "qty": 15,
               "o2o": 12,
               "pickup": false,
               "open": true,
@@ -1880,8 +1872,8 @@
               "name": "검단아라점",
               "code": "DDD8",
               "dist": 6.69,
-              "qty": 5,
-              "o2o": 4,
+              "qty": 4,
+              "o2o": 3,
               "pickup": true,
               "open": true,
               "addr": "인천광역시 검단구 이음대로 479 CS메디컬프라자 101호"
@@ -1890,8 +1882,8 @@
               "name": "고양원마운트점",
               "code": "BAC0",
               "dist": 6.89,
-              "qty": 1,
-              "o2o": 0,
+              "qty": 5,
+              "o2o": 4,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산서구 한류월드로 300"
@@ -1940,8 +1932,8 @@
               "name": "라페스타점",
               "code": "D057",
               "dist": 7.98,
-              "qty": 10,
-              "o2o": 8,
+              "qty": 9,
+              "o2o": 7,
               "pickup": true,
               "open": true,
               "addr": "경기도 고양시 일산동구 중앙로1275번길 38-31 라페스타 A동 102호"
@@ -1990,8 +1982,8 @@
               "name": "파주초롱꽃마을점",
               "code": "DEA6",
               "dist": 8.73,
-              "qty": 2,
-              "o2o": 1,
+              "qty": 1,
+              "o2o": 0,
               "pickup": true,
               "open": true,
               "addr": "경기도 파주시 청석로 115 반석프라자 111~113호"
@@ -2045,7 +2037,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 623,
+          "onlineQty": 597,
           "maxOrderQty": 5,
           "deliveredToday": true,
           "presentable": false,
@@ -2359,7 +2351,7 @@
           "totalStores": 50,
           "inStock": 1,
           "totalQty": 11,
-          "onlineQty": 321,
+          "onlineQty": 300,
           "maxOrderQty": 5,
           "deliveredToday": true,
           "presentable": false,
@@ -2673,7 +2665,7 @@
           "totalStores": 50,
           "inStock": 0,
           "totalQty": 0,
-          "onlineQty": 167,
+          "onlineQty": 150,
           "maxOrderQty": 5,
           "deliveredToday": true,
           "presentable": false,
@@ -2981,7 +2973,7 @@
           ]
         }
       ],
-      "updatedAt": "2027-01-01T07:51:26.773Z"
+      "updatedAt": "2027-01-02T07:28:35.968Z"
     }
   }
 }
